@@ -12,6 +12,7 @@ CHECKS = [
     "hyperliquid_candle_intervals",
     "aster_request_weight",
     "extended_settings_keys",
+    "edgex_multi_kline_price_type",
 ]
 
 

@@ -21,6 +21,7 @@ A 200 response only means the server answered. It does not mean it answered the 
 | `hyperliquid_candle_intervals` | which candle intervals are served | `6h` is rejected with 422 while `8h` and `3d` work. Fix in [hummingbot#8599](https://github.com/hummingbot/hummingbot/pull/8599) |
 | `aster_request_weight` | what do `premiumIndex` and `fundingInfo` cost without a symbol | 10 and not 1. Fix in [api-docs#193](https://github.com/asterdex/api-docs/pull/193) |
 | `extended_settings_keys` | field names of `/info/settings` | `starknetContractAddress` only. Reported in [python_sdk#131](https://github.com/x10xchange/python_sdk/issues/131) |
+| `edgex_multi_kline_price_type` | does `getMultiContractKline` return candles without `priceType` | No. It answers `SUCCESS` with an empty `klineList` until `priceType=LAST_PRICE` is sent |
 
 A check that reports `FINDING` today should flip to `OK` once the API or the client changes. That is the point of keeping them runnable.
 
