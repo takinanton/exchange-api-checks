@@ -10,6 +10,7 @@ import sys
 CHECKS = [
     "dydx_fills_filter",
     "hyperliquid_candle_intervals",
+    "hyperliquid_fills_dex",
     "aster_request_weight",
     "extended_settings_keys",
     "edgex_multi_kline_price_type",
